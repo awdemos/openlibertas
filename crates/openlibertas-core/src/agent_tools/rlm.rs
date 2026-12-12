@@ -28,6 +28,8 @@ pub fn rlm_repl_tool() -> BuiltinTool {
 }
 
 fn validate_python_code(code: &str) -> Result<()> {
+    // Word-boundary matching: "boost" no longer trips on "os", while
+    // "os.path" and "__import__" are still caught.
     let forbidden = [
         "eval",
         "exec",
@@ -43,7 +45,7 @@ fn validate_python_code(code: &str) -> Result<()> {
         "pathlib",
         "shutil",
     ];
-    validation::forbidden(
+    validation::forbidden_words(
         code,
         &forbidden,
         "Code blocked by sandbox: contains forbidden keyword '{pattern}'",
