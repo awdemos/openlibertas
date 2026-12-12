@@ -9,6 +9,7 @@ use crate::domain::{BackendEvent, Message, Model, ToolDefinition};
 
 pub mod multi_provider;
 pub mod registry;
+pub mod runtime;
 
 pub use multi_provider::MultiProvider;
 
