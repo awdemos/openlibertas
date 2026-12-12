@@ -472,6 +472,15 @@ impl MultiProvider {
                 cancel_token,
                 temperature,
             ),
+            // All other variants are OpenAI-compatible API families.
+            _ => self.chat_openai(
+                model,
+                messages,
+                max_tokens,
+                tools,
+                cancel_token,
+                temperature,
+            ),
         }
     }
 
@@ -1586,6 +1595,8 @@ impl MultiProvider {
             ProviderKind::OpenAiCompatible | ProviderKind::Ollama => {
                 self.fetch_models_openai().await
             }
+            // All other variants are OpenAI-compatible API families.
+            _ => self.fetch_models_openai().await,
         }
     }
 
