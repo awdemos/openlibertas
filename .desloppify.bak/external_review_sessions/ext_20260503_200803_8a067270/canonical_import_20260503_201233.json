@@ -714,7 +714,7 @@
   "provenance": {
     "kind": "blind_review_batch_import",
     "blind": true,
-    "runner": "claude",
+    "runner": "assistant-model",
     "session_id": "ext_20260503_200803_8a067270",
     "created_at": "2026-05-03T20:12:33+00:00",
     "packet_path": "/var/home/a/code/openlibertas/.desloppify/review_packet_blind.json",

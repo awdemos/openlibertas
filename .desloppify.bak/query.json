@@ -264,7 +264,7 @@
       "Cargo.lock",
       "target",
       ".git",
-      ".claude",
+      ".assistant-model",
       "personas"
     ],
     "ignore": [],

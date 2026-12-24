@@ -22,7 +22,7 @@ pub enum ProviderKind {
     /// Generic OpenAI-compatible API (default).
     #[default]
     OpenAiCompatible,
-    /// Anthropic Claude API.
+    /// Provider-A assistant-model API.
     Anthropic,
     /// Google Gemini API.
     Gemini,

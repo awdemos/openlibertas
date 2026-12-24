@@ -105,7 +105,7 @@ mod tests {
         let models = vec![
             test_model("gpt-4", "openai"),
             test_model("gpt-4-turbo", "openai"),
-            test_model("claude-3", "anthropic"),
+            test_model("assistant-model-3", "provider-a"),
         ];
         let suggestions = get_model_suggestions(&models, "gpt");
         assert_eq!(suggestions.len(), 2);

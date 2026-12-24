@@ -29,7 +29,7 @@ impl PromptManager {
 
     fn normalize_provider(name: &str) -> String {
         let lower = name.to_lowercase();
-        if lower.contains("anthropic") || lower.contains("claude") {
+        if lower.contains("provider-a") || lower.contains("assistant-model") {
             "anthropic".to_string()
         } else if lower.contains("kimi") {
             "kimi".to_string()
@@ -86,7 +86,7 @@ mod tests {
     #[test]
     fn normalize_provider_partial_matches() {
         assert_eq!(
-            PromptManager::normalize_provider("claude-3-opus"),
+            PromptManager::normalize_provider("assistant-model-3-opus"),
             "anthropic"
         );
         assert_eq!(PromptManager::normalize_provider("gpt-4-turbo"), "gpt");

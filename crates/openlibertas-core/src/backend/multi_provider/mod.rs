@@ -2431,7 +2431,7 @@ mod tests {
     #[test]
     fn anthropic_request_serializes_correctly() {
         let req = AnthropicRequest {
-            model: "claude-3-5-sonnet-20241022".to_string(),
+        model: "assistant-model-3-5-sonnet-20241022".to_string(),
             messages: vec![AnthropicMessage {
                 role: "user".to_string(),
                 content: AnthropicContent::Text("Hello".to_string()),
@@ -2448,7 +2448,7 @@ mod tests {
         };
         let json = serde_json::to_string(&req).unwrap();
         assert!(json.contains("\"model\""));
-        assert!(json.contains("claude-3-5-sonnet-20241022"));
+        assert!(json.contains("assistant-model-3-5-sonnet-20241022"));
         assert!(json.contains("\"system\""));
         assert!(json.contains("\"tools\""));
         assert!(json.contains("\"stream\":true"));
@@ -2458,7 +2458,7 @@ mod tests {
     #[test]
     fn anthropic_request_skips_null_system() {
         let req = AnthropicRequest {
-            model: "claude-3-opus-20240229".to_string(),
+            model: "assistant-model-3-opus-20240229".to_string(),
             messages: vec![],
             max_tokens: 1024,
             system: None,
