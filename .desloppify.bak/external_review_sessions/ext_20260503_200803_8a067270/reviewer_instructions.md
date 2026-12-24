@@ -4,11 +4,11 @@ Session id: ext_20260503_200803_8a067270
 Session token: d515dba65c8f9020047f93c248b7348f
 Blind packet: /var/home/a/code/openlibertas/.desloppify/review_packet_blind.json
 Template output: /var/home/a/code/openlibertas/.desloppify/external_review_sessions/ext_20260503_200803_8a067270/review_result.template.json
-Claude launch prompt: /var/home/a/code/openlibertas/.desloppify/external_review_sessions/ext_20260503_200803_8a067270/claude_launch_prompt.md
+Assistant-model launch prompt: /var/home/a/code/openlibertas/.desloppify/external_review_sessions/ext_20260503_200803_8a067270/assistant-model_launch_prompt.md
 Expected reviewer output: /var/home/a/code/openlibertas/.desloppify/external_review_sessions/ext_20260503_200803_8a067270/review_result.json
 
 Happy path:
-1. Open the Claude launch prompt file and paste it into a context-isolated subagent task.
+1. Open the assistant-model launch prompt file and paste it into a context-isolated subagent task.
 2. Reviewer writes JSON output to the expected reviewer output path.
 3. Submit with the printed --external-submit command.
 

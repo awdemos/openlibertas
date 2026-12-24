@@ -7656,15 +7656,15 @@
       "suppressed_at": null,
       "suppression_pattern": null
     },
-    "stale_exclude::.claude::.claude": {
-      "id": "stale_exclude::.claude::.claude",
+    "stale_exclude::.assistant-model::.assistant-model": {
+      "id": "stale_exclude::.assistant-model::.assistant-model",
       "detector": "stale_exclude",
-      "file": ".claude",
+      "file": ".assistant-model",
       "tier": 4,
       "confidence": "low",
-      "summary": "Excluded directory '.claude' has 0 references from scanned code \u2014 may be stale",
+      "summary": "Excluded directory '.assistant-model' has 0 references from scanned code \u2014 may be stale",
       "detail": {
-        "directory": ".claude",
+        "directory": ".assistant-model",
         "references": 0
       },
       "status": "open",
