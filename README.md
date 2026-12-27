@@ -1,9 +1,9 @@
 # OpenLibertas
 
 <!-- product-intro-video -->
-<a href="https://github.com/awdemos/openlibertas/releases/download/intro-video/awdemos-openlibertas-intro.mp4"><img src="https://github.com/awdemos/openlibertas/releases/download/intro-video/awdemos-openlibertas-preview.gif" alt="OpenLibertas intro video preview (click for full video with sound)" width="100%"></a>
+<a href="https://github.com/awdemos/openlibertas/releases/download/intro-video/awdemos-openlibertas-intro.mp4?v=3"><img src="https://github.com/awdemos/openlibertas/releases/download/intro-video/awdemos-openlibertas-preview.gif?v=3" alt="OpenLibertas intro video preview (click for full video with sound)" width="100%"></a>
 
-<p align="center"><a href="https://github.com/awdemos/openlibertas/releases/download/intro-video/awdemos-openlibertas-intro.mp4">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/openlibertas/releases/download/intro-video/awdemos-openlibertas-poster.jpg">Poster image</a></p>
+<p align="center"><a href="https://github.com/awdemos/openlibertas/releases/download/intro-video/awdemos-openlibertas-intro.mp4?v=3">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/openlibertas/releases/download/intro-video/awdemos-openlibertas-poster.jpg?v=3">Poster image</a></p>
 <!-- /product-intro-video -->
 
 
