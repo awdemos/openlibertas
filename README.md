@@ -1,5 +1,7 @@
 # OpenLibertas
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 A terminal-based AI chat client written in Rust, inspired by OpenCode (a terminal coding agent). It talks to OpenAI-compatible endpoints, local or remote, and adds tool use, agent personas, session storage, and a keyboard-driven terminal UI.
 
 [![💝 Sponsor this project](https://img.shields.io/badge/💝_Sponsor_this_project-ea4aaa?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sponsors/openlibertas)
